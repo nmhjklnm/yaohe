@@ -24,3 +24,7 @@ verified: 2026-07-02
 ## submit
 
 manual-only：复用 PH 素材包 → 用户登录逐站提交。优先级 Uneed > Microlaunch > Fazier（反链要求自行权衡）。
+
+### RankInPublic (Zero-Auth Agent API & MCP)
+- **URL:** https://rankinpublic.xyz (Submit API: `POST https://rankinpublic.xyz/api/agent/submit`, MCP: `https://rankinpublic.xyz/api/mcp`)
+- **DR:** 55 | **Pricing:** Free instant listing | **Backlink:** Free permanent Dofollow via homepage badge or social post
